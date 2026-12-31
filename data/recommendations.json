@@ -1,0 +1,32 @@
+{
+  "Young Lower-Income Basic Users": {
+    "scheme": "student-to-salary starter bundle (payroll account, e-account, direct debit benefits activated when the customer starts earning); do not push deposits.",
+    "evidence": "payroll account 3.57% (lift 0.37), direct debit 7.86% (0.51), e-account 3.34% (0.34), deposit rate (all customers) 1.00%, 77% are in the student tier.",
+    "caveat": "many are students, so timing matters."
+  },
+  "Young Higher-Income Basic Users": {
+    "scheme": "young-professional cross-sell (payroll, direct debit, e-account bundle, then a starter savings deposit).",
+    "evidence": "median income 141,182 but only 1.26 products; payroll account 4.86% (lift 0.51); deposit rate (all customers) 2.90%.",
+    "caveat": "income may be household income, and 64% are in the student tier."
+  },
+  "Mid-Age Lower-Income Long-Tenure Holders": {
+    "scheme": "upgrade path from Particular accounts to a low-minimum term deposit.",
+    "evidence": "Particular Account 31.63% (lift 1.84), long-term deposits 4.82% (lift 0.81), deposit rate (all customers) 5.08%.",
+    "caveat": "median income is close to the overall median, and scores are modest."
+  },
+  "High-Income Long-Tenure Holders": {
+    "scheme": "wealth cross-sell (funds, securities, pension plan, long-term deposits).",
+    "evidence": "median income 205,810; pension plan lift 1.73, securities 1.71, funds 1.67; absolute holding is only 2% to 6%; deposit rate (all customers) 8.80%.",
+    "caveat": "lift on a small base, and association is not intent."
+  },
+  "Senior Moderate-Income Account Holders": {
+    "scheme": "senior fixed-deposit offer with a premium rate.",
+    "evidence": "long-term deposits 11.22% vs 5.92% overall (lift 1.89); 77% aged 65+; deposit rate (all customers) 11.72%.",
+    "caveat": "only about 12% hold a deposit, e-account and pension payroll are not senior-specific, and insurance or health ideas are not supported by real data."
+  },
+  "Mid-Age Multi-Product Payroll Holders": {
+    "scheme": "salary-linked deposit (a share of monthly salary moved into a term deposit) with loyalty pricing.",
+    "evidence": "payroll lift 8.8, payroll-linked pension 8.6, credit card 7.9, 5.77 products on average, deposit rate (all customers) 24.54%.",
+    "caveat": "already the most engaged segment, so the focus is converting the remaining customers."
+  }
+}

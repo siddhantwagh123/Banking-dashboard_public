@@ -1,0 +1,5 @@
+variant,dropped_feature,roc_auc,pr_auc,top_decile_lift,d_roc_auc,d_pr_auc,d_lift
+Full LightGBM (31 features),none,0.9251,0.5464,6.29,0.0,0.0,0.0
+Without tiprel_1mes (30 features),tiprel_1mes,0.919,0.5372,6.2,-0.0061,-0.0092,-0.09
+Without segmento (30 features),segmento,0.8994,0.3866,5.04,-0.0257,-0.1598,-1.25
+Without canal_entrada (30 features),canal_entrada,0.9237,0.5451,6.32,-0.0014,-0.0013,0.03

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+*.env
+kaggle.json
+.kaggle/
+.streamlit/secrets.toml
+*.parquet
+*.zip
+data/target_list.csv

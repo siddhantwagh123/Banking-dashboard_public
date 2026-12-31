@@ -1,0 +1,7 @@
+segment_v2,segment_v2_name,customers,share_pct,avg_age,share_65_plus_pct,median_income,avg_tenure_months,avg_products,deposit_rate_all_pct,test_customers,test_deposit_rate_pct,top10_count,share_of_seg_test_in_top10_pct,look_alike_prospects,top_3_products_by_lift
+0,Young Lower-Income Basic Users,90116,30.71,27.48,0.01,69014.52,27.99,1.16,1.0,18035,1.03,157,0.87,89,"Current Account (93.14%, 1.18x); Mas Particular Account (0.96%, 0.71x); Direct Debit (7.86%, 0.51x)"
+1,High-Income Long-Tenure Holders,34956,11.91,52.54,14.59,205810.16,152.85,1.86,8.8,6840,9.05,955,13.96,592,"Particular Account (43.56%, 2.53x); Pension Plan (2.13%, 1.73x); Securities (5.64%, 1.71x)"
+2,Senior Moderate-Income Account Holders,28549,9.73,72.86,77.3,99761.97,115.54,1.54,11.72,5643,11.57,1442,25.55,927,"Particular Account (33.03%, 1.92x); Long-term Deposits (11.22%, 1.89x); Mas Particular Account (2.21%, 1.63x)"
+3,Mid-Age Lower-Income Long-Tenure Holders,54626,18.62,46.03,0.34,88058.34,136.51,1.51,5.08,11049,5.06,813,7.36,542,"Particular Account (31.63%, 1.84x); Particular Plus Account (7.32%, 1.24x); Current Account (72.92%, 0.92x)"
+4,Young Higher-Income Basic Users,58076,19.79,30.01,0.02,141181.77,33.53,1.26,2.9,11639,2.76,438,3.76,278,"Mas Particular Account (2.13%, 1.57x); Current Account (88.35%, 1.12x); e-Account (7.01%, 0.72x)"
+5,Mid-Age Multi-Product Payroll Holders,27100,9.24,48.01,6.78,124823.39,144.74,5.77,24.54,5479,24.6,2064,37.67,1124,"Payroll (56.28%, 8.80x); Pension (payroll-linked) (61.15%, 8.60x); Credit Card (45.83%, 7.89x)"
